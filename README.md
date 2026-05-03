@@ -4,7 +4,7 @@
 
 This project analyses delivery logistics data to identify key factors affecting delivery performance and delays.
 
----
+
 
 ##  Key Insights
 
@@ -13,7 +13,7 @@ This project analyses delivery logistics data to identify key factors affecting 
 * Delivery partner performance varies
 * Vehicle type has minimal impact
 
----
+
 
 ## 📈 Analysis Performed
 
@@ -25,14 +25,14 @@ This project analyses delivery logistics data to identify key factors affecting 
 * Weather Analysis
 * Vehicle Analysis
 
----
 
-## 🛠️ Tools Used
+
+##  Tools Used
 
 * Python (Pandas, Matplotlib, Seaborn)
 * Jupyter Notebook
 
----
+
 
 ##  Recommendations
 
@@ -40,14 +40,14 @@ This project analyses delivery logistics data to identify key factors affecting 
 * Use weather-based planning
 * Improve underperforming partners
 
----
+
 
 ##  How to Run
 
 1. Open Jupyter Notebook
 2. Run all cells
 
----
+
 
 ##  Author
 
